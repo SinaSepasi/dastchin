@@ -1,0 +1,124 @@
+.panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: clamp(18px, 3vw, 34px);
+  box-shadow: 0 12px 40px #73452d09;
+}
+.auth {
+  max-width: 440px;
+  margin: 6vh auto;
+}
+.auth > svg,
+.edit {
+  color: var(--brick);
+}
+.panel label {
+  display: block;
+  font-weight: 600;
+  margin: 14px 0 0;
+}
+.panel input,
+.panel select,
+.panel textarea {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  border: 1px solid #d7cac0;
+  border-radius: 12px;
+  padding: 10px 13px;
+  background: #fffcf8;
+  font-weight: 400;
+  min-height: 46px;
+}
+.panel small {
+  display: block;
+  color: var(--dim);
+  font-weight: 400;
+  margin-top: 6px;
+}
+.panel [role="alert"] {
+  color: #a12716;
+}
+.panel button:disabled {
+  opacity: 0.55;
+}
+.editor {
+  max-width: 760px;
+  margin: auto;
+}
+.editor > .row {
+  margin-bottom: 20px;
+}
+.editor h1,
+.auth h1 {
+  font-size: 27px;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.panel .upload {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  border: 1px dashed #bf876a;
+  border-radius: 16px;
+  background: #fff7ef;
+  padding: 16px;
+  color: var(--brick);
+  margin-top: 0;
+}
+.upload input {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  margin: 0;
+}
+.upload:focus-within {
+  outline: 2px solid var(--brick);
+}
+.upload img {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.actions {
+  justify-content: space-between;
+  margin-top: 16px;
+}
+@media (max-width: 740px) {
+  .hero {
+    background-size:
+      auto,
+      max(66%, 225px) auto,
+      auto;
+    background-position:
+      center,
+      left center,
+      center;
+  }
+  .editor h1 {
+    font-size: 21px;
+  }
+  .pair {
+    gap: 9px;
+  }
+  .panel select {
+    padding-inline: 6px;
+  }
+  .panel .upload {
+    gap: 8px;
+    padding: 12px;
+  }
+  .upload img {
+    width: 60px;
+    height: 60px;
+  }
+}

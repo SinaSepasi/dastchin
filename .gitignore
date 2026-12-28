@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.tools/
+.superpowers/
+delivery/
+Turn-In/
+Start-Dastchin.cmd
+Design-Preview.html
+docs/fonts/
+docs/superpowers/
+.env*
+!.env.example
+*.log
+*.tsbuildinfo
+next-env.d.ts
